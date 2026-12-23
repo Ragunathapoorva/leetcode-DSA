@@ -3,7 +3,13 @@
 
 <p align="center"> 
     
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=200&section=header&text=PYTHON%20%26%20LEETCODE&fontSize=38&fontColor=00D9FF&animation=fadeIn&fontAlignY=40&desc=From%20Beginner%20to%20Expert%20%7C%20One%20Problem%20at%20a%20Time&descAlignY=65&descSize=16" width="100%" alt="Python and LeetCode Journey banner"/>
+ 
+
+  <img
+    src="https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=220&section=header&text=PYTHON%20%2B%20NEETCODE&fontSize=42&fontColor=00D9FF&animation=fadeIn&fontAlignY=40&desc=DAILY%20CODING%20%7C%20BEGINNER%20TO%20EXPERT&descAlignY=65&descSize=16"
+    width="100%"
+    alt="Python and NeetCode Coding Journey"
+  />
 </p>
 
 <p align="center">
