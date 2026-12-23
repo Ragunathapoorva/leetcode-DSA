@@ -501,6 +501,6 @@ See the [LICENSE](LICENSE) file for details.
 ---
 
 ## Connect With Me 
-<a> <align="center">   <a href="https://github.com/Ragunathapoorva">     <img src="https://img.shields.io/badge/GitHub-Ragunathapoorva-181717?style=for-the-badge&logo=github" alt="GitHub"/>   </a>   <a href="https://www.linkedin.com/in/ragunath-suresh-8b586b268/">     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>   </a> </p>
+<a>  <a href="https://github.com/Ragunathapoorva">     <img src="https://img.shields.io/badge/GitHub-Ragunathapoorva-181717?style=for-the-badge&logo=github" alt="GitHub"/>   </a>   <a href="https://www.linkedin.com/in/ragunath-suresh-8b586b268/">     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>   </a> </p>
 
 <p align="center">   <strong>Learning. Practicing. Improving. Repeating.</strong> </p>
