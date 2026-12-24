@@ -33,3 +33,20 @@ print(prices[0])
 print(prices[4])
 print(len(prices))
 print(sum(prices))
+
+
+add without using an any inbuild function
+
+numbers = [2, 4, 6, 8, 10] 
+
+numbers = [2, 4, 6, 8, 10]
+
+total = 0
+
+total = total + 2
+total = total + 4
+total = total + 6
+total = total + 8
+total = total + 10
+
+print(total)
