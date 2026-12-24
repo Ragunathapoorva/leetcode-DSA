@@ -16,3 +16,20 @@ numbers = [ 12 , 32 , 323, 113, 131, 313]
 print(numbers[-1])
 print(numbers[-2]) 
 print(numbers[-3])
+
+
+prices = [100, 200, 300, 400, 500]
+
+
+Find:
+- First product price.
+- Last product price.
+- Number of products.
+- Total price of all products.
+Try writing the complete Python code.
+
+prices = [ 100 , 200 , 300 , 400 , 500 ]
+print(prices[0])
+print(prices[4])
+print(len(prices))
+print(sum(prices))
